@@ -12,8 +12,8 @@
     "front-matter-loader": "^0.1.2",
     "highlight.js": "^9.10.0",
     "json-loader": "^0.5.4",
-    "marked": "^0.3.6",
-    "nuxt": "^0.10.5"
+    "marked": "^0.3.17",
+    "nuxt": "^3.21.7"
   },
   "devDependencies": {
     "now": "^4.10.3"
