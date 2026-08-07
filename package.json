@@ -13,7 +13,7 @@
     "highlight.js": "^10.4.1",
     "json-loader": "^0.5.4",
     "marked": "^4.0.10",
-    "nuxt": "^3.21.7"
+    "nuxt": "^3.21.10"
   },
   "devDependencies": {
     "now": "^4.10.3"
